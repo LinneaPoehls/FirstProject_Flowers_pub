@@ -6,7 +6,6 @@
 ## 🌿 Description
 Light up the currupted flowers to escape the forest.
 
----
 
 ## 🎮 About This Project
 My first ever game! A small, 3rd-person cozy game prototype built in **Unreal Engine 5** using **C++**. I created this as a personal passion and learning project to transform what I have learned into my first own project and not get stuck in tutorial hell.
@@ -15,14 +14,12 @@ My first ever game! A small, 3rd-person cozy game prototype built in **Unreal En
 * **Language:** C++
 * **Playtime:** ~5 minutes
 
----
 
 ## 🛠️ What I Built & Learned   TODO
 * **Character & Gameplay Logic:** Implemented core player movement, camera controls, and environment interactions in C++.
 * **UI & State Management:** Built simple UI feedback triggers and interactive world elements.
 * **Log-Based Debugging:** Used custom `UE_LOG` outputs throughout the C++ code to track down state bugs, collision issues, and null-pointer crashes during playtesting.
 
----
 
 ## ✅ Final Playtest Checklist    TODO
 Before uploading this repository, I ran a quick manual playtest pass to ensure everything works smoothly:
@@ -31,7 +28,6 @@ Before uploading this repository, I ran a quick manual playtest pass to ensure e
 * [x] UI prompts appear and disappear cleanly without overlapping.
 * [x] No fatal errors or warnings in the Unreal Output Log during a full playthrough.
 
----
 
 ## 📂 What's Inside This Repo
 * `/Source` – The C++ source files (`.h` and `.cpp`) I wrote for this prototype.
