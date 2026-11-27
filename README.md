@@ -22,12 +22,13 @@ My first ever game! A small, 3rd-person cozy game prototype built in **Unreal En
 * **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to isolate game logic bugs, audio triggers, and null-pointer crashes during playtesting.
 
 
-## ✅ Final Playtest Checklist    TODO
-Before uploading this repository, I ran a quick manual playtest pass to ensure everything works smoothly:
-* [x] Player movement and jumping work without getting stuck in level geometry.
-* [x] Interactive triggers fire reliably and reset properly.
-* [x] UI prompts appear and disappear cleanly without overlapping.
-* [x] No fatal errors or warnings in the Unreal Output Log during a full playthrough.
+## ✅ Final Playtest Checklist
+Before uploading this repository, I ran a manual playtest pass focusing on gameplay mechanics and edge cases:
+* [x] Projectiles spawn correctly, travel along expected trajectories, and cleanly destroy on impact without lingering in memory.
+* [x] Moving actors follow their defined paths without clipping into static level geometry or pushing the player out of bounds.
+* [x] Interactive triggers fire reliably and do not double-trigger when rapidly entered and exited.
+* [x] Sound effects and particle systems trigger in sync with gameplay actions without overlapping or cutting off abruptly.
+* [x] Zero fatal errors or null-pointer warnings in the Unreal Output Log during a complete playthrough.
 
 
 ## 📂 What's Inside This Repo
