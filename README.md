@@ -36,9 +36,11 @@ Before uploading this repository, I ran a quick manual playtest pass to ensure e
 * `/Media` – Screenshots of the prototype.
 * *(Note: Heavy asset folders like `/Content`, `/Binaries`, and `/Intermediate` are excluded via `.gitignore` to keep the repo clean and lightweight.)*
 
-## 📂 Free Assets Used   TODO
-* "Korean Traditional Pattern Effect" by kcisa
+## 📂 Free Assets Used
 * "Paragon: Yin" by Epic Games
 * "Low Poly Nature" by Vertex Rage Studio
-* sounddddddd
+* "Korean Traditional Pattern Effect" by kcisa
+* "FREE Fantasy Music Pack" by Fictium Sound Design
+* "Interface & Item Sounds Pack" by Daydream Sound
+* "Small Sound Kit" by Sound Works 12
 
