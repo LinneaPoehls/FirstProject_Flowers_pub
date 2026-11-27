@@ -1,4 +1,4 @@
-# 🌿 FirstProject: Flowers – 3rd-Person Cozy Game
+# 🌹 FirstProject: Flowers – 3rd-Person Cozy Game
 
 ![Gameplay Screenshot](Media/screenshot.png)
 *(Tipp: Ersetze das mit einem schönen Screenshot aus deinem Spiel)*
@@ -36,7 +36,7 @@ Before uploading this repository, I ran a quick manual playtest pass to ensure e
 * `/Media` – Screenshots of the prototype.
 * *(Note: Heavy asset folders like `/Content`, `/Binaries`, and `/Intermediate` are excluded via `.gitignore` to keep the repo clean and lightweight.)*
 
-## 📂 Free Assets Used
+## 🎨 Free Assets Used
 * "Paragon: Yin" by Epic Games
 * "Low Poly Nature" by Vertex Rage Studio
 * "Korean Traditional Pattern Effect" by kcisa
