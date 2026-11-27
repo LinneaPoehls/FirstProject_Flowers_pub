@@ -17,9 +17,9 @@ My first ever game! A small, 3rd-person cozy game prototype built in **Unreal En
 
 ## 🛠️ What I Built & Learned   TODO
 * **Character & Gameplay Logic:** Implemented triggers, projectiles, moving actors and environment interactions in C++.
-* **Effects:** Added sound effects and particle effects in C++.
+* **Audio & VFX Effects:** Programmatically triggered sound effects and particle systems directly from C++.
 * **UI & State Management:** Built simple UI feedback triggers and interactive world elements.
-* **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to track down game logic bugs, sound issues, and null-pointer crashes during playtesting.
+* **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to isolate game logic bugs, audio triggers, and null-pointer crashes during playtesting.
 
 
 ## ✅ Final Playtest Checklist    TODO
