@@ -16,9 +16,10 @@ My first ever game! A small, 3rd-person cozy game prototype built in **Unreal En
 
 
 ## 🛠️ What I Built & Learned   TODO
-* **Character & Gameplay Logic:** Implemented core player movement, camera controls, and environment interactions in C++.
+* **Character & Gameplay Logic:** Implemented triggers, projectiles, moving actors and environment interactions in C++.
+* **Effects:** Added sound effects and particle effects in C++.
 * **UI & State Management:** Built simple UI feedback triggers and interactive world elements.
-* **Log-Based Debugging:** Used custom `UE_LOG` outputs throughout the C++ code to track down state bugs, collision issues, and null-pointer crashes during playtesting.
+* **Log-Based Debugging:** Used temporary custom `UE_LOG` outputs throughout the C++ code to track down game logic bugs, sound issues, and null-pointer crashes during playtesting.
 
 
 ## ✅ Final Playtest Checklist    TODO
@@ -36,5 +37,8 @@ Before uploading this repository, I ran a quick manual playtest pass to ensure e
 * *(Note: Heavy asset folders like `/Content`, `/Binaries`, and `/Intermediate` are excluded via `.gitignore` to keep the repo clean and lightweight.)*
 
 ## 📂 Free Assets Used   TODO
-* 
+* "Korean Traditional Pattern Effect" by kcisa
+* "Paragon: Yin" by Epic Games
+* "Low Poly Nature" by Vertex Rage Studio
+* sounddddddd
 
