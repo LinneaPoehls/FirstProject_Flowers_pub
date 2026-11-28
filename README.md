@@ -1,7 +1,6 @@
 # 🌹 FirstProject: Flowers – 3rd-Person Cozy Game
 
-![Gameplay Screenshot](Media/screenshot.png)
-*(Tipp: Ersetze das mit einem schönen Screenshot aus deinem Spiel)*
+[Gameplay GIF](Media/OneFlower.gif)
 
 ## 🌿 Description
 Light up the currupted flowers to escape the forest.
