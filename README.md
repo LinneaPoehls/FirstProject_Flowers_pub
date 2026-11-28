@@ -12,10 +12,10 @@ My first ever game! A small, 3rd-person cozy game prototype built in **Unreal En
 
 * **Engine:** Unreal Engine 5.4
 * **Language:** C++
-* **Playtime:** ~5 minutes
+* **Playtime:** ~5-10 minutes
 
 
-## 🛠️ What I Built & Learned   TODO
+## 🛠️ What I Built & Learned
 * **Character & Gameplay Logic:** Implemented triggers, projectiles, moving actors and environment interactions in C++.
 * **Audio & VFX Effects:** Programmatically triggered sound effects and particle systems directly from C++.
 * **UI & State Management:** Built simple UI feedback triggers and interactive world elements.
